@@ -8,9 +8,9 @@ Autor: Paweł Rawicki
 używany format opisu XML
 
 + po stronie klienta
-      *sterowanie
-      *opis planszy:
-         `<plansza>
+      * sterowanie
+      *  opis planszy:
+`````<plansza>
 
 <ramka>
  <size_x>500</size_x>
@@ -62,7 +62,7 @@ używany format opisu XML
  <image>cel.jpg</image> 
 </klocek>
 </plansza>
-`
+`````
 + po stronie serwera: analogiczny do zapisu po stronie klienta, tylko, że w jednej linii
      *sterowanie np:
         `<sterowanie><liczba_leveli>2</liczba_leveli><level0>plansza_serwer4.txt</level0><level1>plansza_serwer1.txt</level1><level2>plansza_serwer2.txt</level2><moneta><obraz>moneta.png</obraz><wartosc>1</wartosc></moneta></sterowanie>`
