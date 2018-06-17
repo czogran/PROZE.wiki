@@ -9,7 +9,7 @@ używany format opisu XML
 
 + po stronie klienta
       * sterowanie
-      *  opis planszy:
+      * opis planszy:
 `````<plansza>
 
 <ramka>
