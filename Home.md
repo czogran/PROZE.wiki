@@ -29,7 +29,18 @@ używany format opisu XML
 
 
    * opis planszy:
-`````<plansza>
+      * ramka definiuje wielkość planszy, tło
+      * następnie podane są parametry piłki
+         * życia mówią ile razy gracz może bezkarnie wjechać w przeszkodę, ważne jest to że życia wczytuje się tylko dla 1 levelu, z następnych nie mają już znaczenia 
+         * `r` jest to średnica piłki, `x` i `y` położenie początkowe
+         * oraz obrazek, który opisuje wygląd piłki
+      * klocki opisują przeszkody po drodze
+        * pierwszy klocek definiuje obrazek jaki znajduje się w ramce- tzn. ramka określa wymiary i tło po którym się poruszamy, a pierwszy klocek określa obwód ramki oraz pole wycięte od środka 
+        * następne przeszkody opisują zwykłe klocki
+        * ostatni klocek opisuje cel do którego dążymy
+  
+`````
+<plansza>
 
 <ramka>
  <size_x>500</size_x>
