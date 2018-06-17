@@ -23,7 +23,8 @@ używany format opisu XML
 <obraz>moneta.png</obraz>
 <wartosc>1</wartosc>
 </moneta>
-</sterowanie>```
+</sterowanie>
+```
 
 
 
