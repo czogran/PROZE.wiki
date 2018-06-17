@@ -8,8 +8,13 @@ Autor: Paweł Rawicki
 używany format opisu XML
 
 + po stronie klienta
-   * sterowanie:
-````<sterowanie>
+   * sterowanie: wywoływane jest kiedy klient jest offline, gdy jest online korzysta z pliku sterowanie z serwera
+      * podany jest znacznik mówiący o rodzaju pliku
+      * następnie podana jest liczba dostępnych leveli
+      * później są podane plansze, które ma brać dla odpowiedniego levelu
+      * i obrazek jakim ma być reprezentowana moneta w grze
+```
+<sterowanie>
 <liczba_leveli>1</liczba_leveli>
 <level0>plansza.txt</level0>
 <level1>plansza3.txt</level1>
@@ -18,7 +23,10 @@ używany format opisu XML
 <obraz>moneta.png</obraz>
 <wartosc>1</wartosc>
 </moneta>
-</sterowanie>````
+</sterowanie>```
+
+
+
    * opis planszy:
 `````<plansza>
 
