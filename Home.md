@@ -6,7 +6,67 @@ Autor: Paweł Rawicki
 * są okrągłe do piłki i monet oraz prostokątne do przeszkód, celu i ramki
 ## TEKSTOWE
 używany format opisu XML
-* po stronie serwera:zapisane w 1 linii
-np.:
-`<sterowanie><liczba_leveli>2</liczba_leveli><level0>plansza_serwer4.txt</level0><level1>plansza_serwer1.txt</level1><level2>plansza_serwer2.txt</level2><moneta><obraz>moneta.png</obraz><wartosc>1</wartosc></moneta></sterowanie>`
 
++ po stronie klienta
+      *sterowanie
+      *opis planszy:
+         `<plansza>
+
+<ramka>
+ <size_x>500</size_x>
+ <size_y>400</size_y>
+ <tekst_x>0.01f</tekst_x>
+ <background>cegly.jpg</background>
+</ramka>
+
+<pilka>
+ <zycia>1</zycia>
+ <x>0.2</x>
+ <y>0.2</y>
+ <r>0.1</r>
+  <image>pilka3.png</image>
+</pilka>
+
+
+
+<klocek typ="ramka">
+ <x1>0.01</x1>
+ <y1>0.1</y1>
+ <x2>0.96</x2>
+ <y2>0.84</y2>
+ <image>mapa1.jpg</image> 
+</klocek>
+
+
+<klocek>
+ <x1>0.03</x1>
+ <y1>0.3</y1>
+ <x2>0.1</x2>
+ <y2>0.1</y2>
+ <image>cegly.jpg</image> 
+</klocek>
+
+<klocek>
+ <x1>0.05</x1>
+ <y1>0.6</y1>
+ <x2>0.4</x2>
+ <y2>0.3</y2>
+ <image>cegly.jpg</image> 
+</klocek>
+
+<klocek>
+ <x1>0.6</x1>
+ <y1>0.6</y1>
+ <x2>0.1</x2>
+ <y2>0.1</y2>
+ <image>cel.jpg</image> 
+</klocek>
+</plansza>
+`
++ po stronie serwera: analogiczny do zapisu po stronie klienta, tylko, że w jednej linii
+     *sterowanie np:
+        `<sterowanie><liczba_leveli>2</liczba_leveli><level0>plansza_serwer4.txt</level0><level1>plansza_serwer1.txt</level1><level2>plansza_serwer2.txt</level2><moneta><obraz>moneta.png</obraz><wartosc>1</wartosc></moneta></sterowanie>`
+     * struktura:pierwszy znacznik odpowiada za rodzaj pliku, następne za dodatkowe informacje.
+     * opis planszy:
+             
+           
