@@ -8,8 +8,18 @@ Autor: Paweł Rawicki
 używany format opisu XML
 
 + po stronie klienta
-      * sterowanie
-      * opis planszy:
+   * sterowanie:
+````<sterowanie>
+<liczba_leveli>1</liczba_leveli>
+<level0>plansza.txt</level0>
+<level1>plansza3.txt</level1>
+<level2>plansza.txt</level2>
+<moneta>
+<obraz>moneta.png</obraz>
+<wartosc>1</wartosc>
+</moneta>
+</sterowanie>````
+   * opis planszy:
 `````<plansza>
 
 <ramka>
@@ -64,7 +74,7 @@ używany format opisu XML
 </plansza>
 `````
 + po stronie serwera: analogiczny do zapisu po stronie klienta, tylko, że w jednej linii
-     *sterowanie np:
+     * sterowanie np:
         `<sterowanie><liczba_leveli>2</liczba_leveli><level0>plansza_serwer4.txt</level0><level1>plansza_serwer1.txt</level1><level2>plansza_serwer2.txt</level2><moneta><obraz>moneta.png</obraz><wartosc>1</wartosc></moneta></sterowanie>`
      * struktura:pierwszy znacznik odpowiada za rodzaj pliku, następne za dodatkowe informacje.
      * opis planszy:
