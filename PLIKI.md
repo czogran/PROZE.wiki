@@ -106,4 +106,4 @@ używany format opisu XML
 Jeżeli gracz chce grać ofline to musi zmieniać wyłącznie pliki po stronie klijenta.
 Mozę tworzyć nowe plansze według schematu podanego powyżej i je wywoływać jako odpowiedni level w sterowaniu
 ## ONLINE
-Należy zmieniać pliki po stronie serwera. Po stronie klienta są tylko 2 pliki odpowiadające za grę w trybie ofline- _sterowanie_klijent_ i  _plansza_klijent_    
+Należy zmieniać pliki po stronie serwera. Po stronie klienta są tylko 2 pliki odpowiadające za grę w trybie ofline- _sterowanie_klijent_ i  _plansza_klijent_ . Są one ściągane z serwera, jest tylko 1 plansza, ponieważ w trybie online na bieżąco pobieramy nowe plansze i nie musimy przechowywać starych i nowych. Zmienianie po stronie serwera wygląda analogicznie do zmian jak jest się ofline.
