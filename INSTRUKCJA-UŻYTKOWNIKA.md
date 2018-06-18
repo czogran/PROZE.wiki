@@ -13,6 +13,8 @@
 ![](https://github.com/czogran/PROZE/blob/prawiegotowe/gra_proze.png)
 
 
-4. po naciśnieciu p gra się nam pauzuje i pojawia się okno sklepu
+4. po naciśnieciu p gra się nam pauzuje i pojawia się okno sklepu, można w nim nabyć życia, czy mniejszą piłkę
+  * mniejsza piłka jest tylko na jeden level
+  * dodatkowe życia są na całą grę
 
 ![](https://github.com/czogran/PROZE/blob/prawiegotowe/sklep_proze.png)
