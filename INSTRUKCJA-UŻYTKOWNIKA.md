@@ -8,7 +8,7 @@
 ![](https://github.com/czogran/PROZE/blob/prawiegotowe/online_proze.png)
 
 
-3. po naciśnięciu start pojawia się okienko gry, jeżeli jesteśmy online, pliki są pobierane z serwera, jeżeli ofline, gramy na domyślnych planszach
+3. po naciśnięciu start pojawia się okienko gry, jeżeli jesteśmy online, pliki są pobierane z serwera, jeżeli ofline, gramy na domyślnych planszach, sterowanie strzałkami
 
 ![](https://github.com/czogran/PROZE/blob/prawiegotowe/gra_proze.png)
 
