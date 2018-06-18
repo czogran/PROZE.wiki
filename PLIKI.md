@@ -101,4 +101,9 @@ używany format opisu XML
      * struktura:pierwszy znacznik odpowiada za rodzaj pliku, następne za dodatkowe informacje.
      * opis planszy:analogicznie jak w wersji ofline, tylko że w 1 linijce
              
-           
+ # EDYCJA PLIKÓW
+## OFLINE
+Jeżeli gracz chce grać ofline to musi zmieniać wyłącznie pliki po stronie klijenta.
+Mozę tworzyć nowe plansze według schematu podanego powyżej i je wywoływać jako odpowiedni level w sterowaniu
+## ONLINE
+Należy zmieniać pliki po stronie serwera. Po stronie klienta są tylko 2 pliki odpowiadające za grę w trybie ofline- _sterowanie_klijent_ i  _plansza_klijent_    
