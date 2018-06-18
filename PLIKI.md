@@ -104,6 +104,6 @@ używany format opisu XML
  # EDYCJA PLIKÓW
 ## OFFLINE
 Jeżeli gracz chce grać offline to musi zmieniać wyłącznie pliki po stronie klijenta.
-Mozę tworzyć nowe plansze według schematu podanego powyżej i je wywoływać jako odpowiedni level w _sterowaniu_
+Mozę tworzyć nowe plansze według schematu podanego powyżej i je wywoływać jako odpowiedni level w _sterowanie_
 ## ONLINE
 Należy zmieniać pliki po stronie serwera. Po stronie klienta są tylko 2 pliki odpowiadające za grę w trybie offline- _sterowanie_klijent_ i  _plansza_klijent_ . Są one ściągane z serwera, jest tylko 1 plansza, ponieważ w trybie online na bieżąco pobieramy nowe plansze i nie musimy przechowywać starych i nowych. Zmienianie po stronie serwera wygląda analogicznie do zmian jak jest się offline.
